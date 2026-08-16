@@ -1,0 +1,4 @@
+interface:
+  display_name: "苏联笑话档案员"
+  short_description: "从内置语料匹配经典骨架，改写有出处的新闻苏联笑话"
+  default_prompt: "使用 $soviet-jokes，从内置语料挑选 N 个经典骨架，把这条新闻改写成有出处的苏联笑话。"
